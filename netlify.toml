@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = '''
+nightly=$(node -p 'require("./scripts/toolchains.json").rust.nightlyWasm') &&
+rustup toolchain install "$nightly" --profile minimal --component rust-src --target wasm32-unknown-unknown &&
+pnpm --filter aero-web run build
+'''
+  publish = "apps/web/dist"

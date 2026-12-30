@@ -32,6 +32,8 @@ Historically we relied on the moving `stable` and `+nightly` channels. This has 
 - All nightly-dependent entrypoints must use this pinned nightly toolchain:
   - `apps/web/scripts/build_wasm.mjs` (threaded variant)
   - `just setup` (installs the pinned nightly + `rust-src`)
+  - Netlify (`netlify.toml` installs the pinned nightly, `rust-src`, and the
+    Wasm target before the web build publishes `apps/web/dist`)
   - CI (threaded WASM smoke build)
   - CI fuzz smoke workflow (cargo-fuzz)
 - There is no CI here; when a nightly toolchain is needed, take it from
