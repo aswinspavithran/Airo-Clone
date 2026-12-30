@@ -1,0 +1,14 @@
+{
+  "name": "@aero/aero-stats",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "exports": "./src/index.js",
+  "scripts": {
+    "check:node": "node ../../scripts/check-node-version.mjs",
+    "pretest": "pnpm run check:node",
+    "test": "node --test test/*.test.js"
+  }
+}

@@ -1,0 +1,11 @@
+[package]
+name = "aero-pc-constants"
+version = "0.1.0"
+rust-version.workspace = true
+edition = "2021"
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+aero-devices = { path = "../devices" }

@@ -1,0 +1,7 @@
+{
+  "$schema": "../../drivers/build/driver-package.schema.json",
+  "additionalFiles": ["README.md"],
+  "wdfCoInstaller": {
+    "kmdfVersion": "1.11"
+  }
+}

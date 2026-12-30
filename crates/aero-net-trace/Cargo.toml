@@ -1,0 +1,20 @@
+[package]
+name = "aero-net-trace"
+version = "0.1.0"
+rust-version.workspace = true
+edition = "2021"
+publish = false
+
+[features]
+default = []
+# Opt-in flag to treat network tracing as "available" in release builds.
+net-trace = []
+
+[dependencies]
+aero-net-backend = { path = "../aero-net-backend" }
+aero-net-stack = { path = "../aero-net-stack" }
+aero-pcapng = { path = "../aero-pcapng" }
+workspace-hack = { version = "0.1", path = "../workspace-hack" }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+web-time = "1"

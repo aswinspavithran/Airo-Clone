@@ -1,0 +1,9 @@
+[package]
+name = "aero-interrupts"
+version = "0.1.0"
+rust-version.workspace = true
+edition = "2021"
+publish = false
+
+[dependencies]
+aero-io-snapshot = { path = "../aero-io-snapshot" }

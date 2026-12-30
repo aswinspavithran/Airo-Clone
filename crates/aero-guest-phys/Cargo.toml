@@ -1,0 +1,10 @@
+[package]
+name = "aero-guest-phys"
+version = "0.1.0"
+rust-version.workspace = true
+edition = "2024"
+publish = false
+
+[dependencies]
+aero-pc-constants = { path = "../aero-pc-constants" }
+
